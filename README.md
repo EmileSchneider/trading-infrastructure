@@ -12,6 +12,8 @@ The unified infrastructure will help me manage risk and capital allocation acros
 
 This repo's role is to be the architecture hub linking out to individual component repos.
 
+![Global Macro Dashboard in Excel pulling data form MS SQL Server Views](global_macro_dashboard_v1.PNG)
+
 ## Architecture
 MS SQL Server as the primary data store
 Excel as the Dashboard and data exploration tool
@@ -19,7 +21,7 @@ C#/F#/Python for algorithms and data analysis with a preference for F#
 
 All running on my home server, deployed with Nix, managed by systemd.
 
-![Global Macro Dashboard in Excel pulling data form MS SQL Server Views](global_macro_dashboard_v1.PNG)
+
 
 ```mermaid
 flowchart LR
