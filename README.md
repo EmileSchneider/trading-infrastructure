@@ -73,11 +73,20 @@ flowchart LR
 *Solid arrows = live; dashed arrows = planned.*
 
 ## Current State 
+### Components
 | Component | Repo | Stack | Status |
 |---|---|---|---|
 | DataGatherer | https://github.com/EmileSchneider/data-infrastructure | Python, Powershell, NixOS | LIVE | 
 | MarketData.Database | https://github.com/EmileSchneider/database-infra | TSQL, MS SQL Server | LIVE |
 | Dashboards | -- | Excel | Live |
+| TF Strategy | -- | F#, MS SQL, Excel | WIP |
+
+### Data & Ops Snapshot 
+Macro Indicators - 17 
+Crypto - 2 
+ETF - 5 
+Futures - 10
+FX - 7
 
 ## Roadmap
 
