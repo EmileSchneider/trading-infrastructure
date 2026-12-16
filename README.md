@@ -19,6 +19,8 @@ C#/F#/Python for algorithms and data analysis with a preference for F#
 
 All running on my home server, deployed with Nix, managed by systemd.
 
+![Global Macro Dashboard in Excel pulling data form MS SQL Server Views](global_macro_dashboard_v1.PNG)
+
 ```mermaid
 flowchart LR
     subgraph Sources["Data Sources"]
