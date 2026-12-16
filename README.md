@@ -103,52 +103,75 @@ flowchart LR
 | `US_UNRATE` | Labor | Coincident | FRED |
 | `US_USD_BROAD` | FX | Leading | FRED |
 
-| Instrument | Asset Class |
+#### Indices (20)
+
+| Instrument | Source |
 | :--- | :--- |
-| ASX 200 (Australia) | Index |
-| Sensex (India) | Index |
-| Bovespa (Brazil) | Index |
-| Dow Jones Industrial Average | Index |
-| CAC 40 (France) | Index |
-| FTSE 100 (UK) | Index |
-| DAX (Germany) | Index |
-| S&P 500 | Index |
-| Hang Seng (Hong Kong) | Index |
-| KOSPI (South Korea) | Index |
-| IPC MEXICO | Index |
-| Euronext 100 Index | Index |
-| Nikkei 225 (Japan) | Index |
-| Nasdaq 100 | Index |
-| Russell 2000 | Index |
-| SMI (Switzerland) | Index |
-| STI Index | Index |
-| Euro Stoxx 50 | Index |
-| CBOE Volatility Index | Index |
-| CSI 300 (China) | Index |
-| AUD/USD | FX |
-| Bitcoin | Crypto |
-| Brent Crude Oil | Future |
-| WTI Crude Oil | Future |
-| Invesco DB Commodity Index | ETF |
-| US Dollar Index (DXY) | FX |
-| Ethereum | Crypto |
-| EUR/USD | FX |
-| GBP/USD | FX |
-| Gold | Future |
-| Copper | Future |
-| High Yield Corporate Bond ETF | ETF |
-| Investment Grade Corp Bond ETF | ETF |
-| Natural Gas | Future |
-| Global Metals & Mining ETF | ETF |
-| Platinum | Future |
-| Silver | Future |
-| 20+ Year Treasury Bond ETF | ETF |
-| USD/CHF | FX |
-| USD/CNY | FX |
-| USD/JPY | FX |
-| Corn | Future |
-| Soybeans | Future |
-| Wheat | Future |
+| ASX 200 (Australia) | Yahoo Finance |
+| Sensex (India) | Yahoo Finance |
+| Bovespa (Brazil) | Yahoo Finance |
+| Dow Jones Industrial Average | Yahoo Finance |
+| CAC 40 (France) | Yahoo Finance |
+| FTSE 100 (UK) | Yahoo Finance |
+| DAX (Germany) | Yahoo Finance |
+| S&P 500 | Yahoo Finance |
+| Hang Seng (Hong Kong) | Yahoo Finance |
+| KOSPI (South Korea) | Yahoo Finance |
+| IPC MEXICO | Yahoo Finance |
+| Euronext 100 Index | Yahoo Finance |
+| Nikkei 225 (Japan) | Yahoo Finance |
+| Nasdaq 100 | Yahoo Finance |
+| Russell 2000 | Yahoo Finance |
+| SMI (Switzerland) | Yahoo Finance |
+| STI Index | Yahoo Finance |
+| Euro Stoxx 50 | Yahoo Finance |
+| CBOE Volatility Index | Yahoo Finance |
+| CSI 300 (China) | Yahoo Finance |
+
+#### Futures (10)
+
+| Instrument | Source |
+| :--- | :--- |
+| Brent Crude Oil | Yahoo Finance |
+| WTI Crude Oil | Yahoo Finance |
+| Gold | Yahoo Finance |
+| Copper | Yahoo Finance |
+| Natural Gas | Yahoo Finance |
+| Platinum | Yahoo Finance |
+| Silver | Yahoo Finance |
+| Corn | Yahoo Finance |
+| Soybeans | Yahoo Finance |
+| Wheat | Yahoo Finance |
+
+#### FX (7)
+
+| Instrument | Source |
+| :--- | :--- |
+| AUD/USD | Yahoo Finance |
+| US Dollar Index (DXY) | Yahoo Finance |
+| EUR/USD | Yahoo Finance |
+| GBP/USD | Yahoo Finance |
+| USD/CHF | Yahoo Finance |
+| USD/CNY | Yahoo Finance |
+| USD/JPY | Yahoo Finance |
+
+#### ETFs (5)
+
+| Instrument | Source |
+| :--- | :--- |
+| Invesco DB Commodity Index | Yahoo Finance |
+| High Yield Corporate Bond ETF | Yahoo Finance |
+| Investment Grade Corp Bond ETF | Yahoo Finance |
+| Global Metals & Mining ETF | Yahoo Finance |
+| 20+ Year Treasury Bond ETF | Yahoo Finance |
+
+#### Crypto (2)
+
+| Instrument | Source |
+| :--- | :--- |
+| Bitcoin | Yahoo Finance |
+| Ethereum | Yahoo Finance |
+
 ## Roadmap
 
 ## Design Decisions
