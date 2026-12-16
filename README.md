@@ -78,7 +78,7 @@ flowchart LR
 |---|---|---|---|
 | DataGatherer | https://github.com/EmileSchneider/data-infrastructure | Python, Powershell, NixOS | LIVE | 
 | MarketData.Database | https://github.com/EmileSchneider/database-infra | TSQL, MS SQL Server | LIVE |
-| Dashboards | -- | Excel | Live |
+| Dashboards | -- | Excel | LIVE |
 | TF Strategy | -- | F#, MS SQL, Excel | WIP |
 
 ### Data & Ops Snapshot 
