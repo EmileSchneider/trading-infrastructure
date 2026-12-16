@@ -177,4 +177,26 @@ flowchart LR
 
 ## Roadmap
 
+### Phase 1 - Global Macro & Research Layer (In Progress)
+- Finish Global Macro Dashboard (regime scoring / composite Leading vs Coincident view).
+- Build F# library of Excel function for reusable quantitative analysis of data series
+  - also ensures no drift between Excel and execution
+
+### Phase 2 - Automated Crypto Perp Trend-Following (Hyperliquid) (Next)
+#### Market & Carry Data
+- Ingest Hyperliquid perpetual OLCHV, mark/index prices, and funding rates into MarketData.Database
+#### Forecast Engine 
+- Modular trading rules (standard trend rules like EWMAC/breakout, custom signals such as Bollinger Band Distances, adjusted momentum
+- Forecast standardization (scaled to avg |forecast| = 10, capped at +- 20), and weighted combination with forecast diversification multiplier
+### Volatility Targeting and Position Sizing
+- EWMA volatility estimation per instrument
+- Portfolio-level vol target, instrument weights + IDM, and position buffering to avoid churning fees on tiny forecast changes
+### Execution, Risk Controls, and Reconciliation
+- Target-position vs actual-position diffing
+- hard pre-trade risk limits
+- periodic reconciliation loop comparing local DB state against live HLP positions/fills + alerting on drift
+
+### Phase 3 - Equity L/S & Deep Value tooling
+- Fundamentals & earnings ingestions for screening
+- Portfolio exposure, beta/sector breakdown 
 ## Design Decisions
