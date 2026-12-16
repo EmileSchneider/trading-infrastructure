@@ -199,4 +199,4 @@ flowchart LR
 ### Phase 3 - Equity L/S & Deep Value tooling
 - Fundamentals & earnings ingestions for screening
 - Portfolio exposure, beta/sector breakdown 
-## Design Decisions
+
