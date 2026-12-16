@@ -82,6 +82,8 @@ flowchart LR
 | TF Strategy | -- | F#, MS SQL, Excel | WIP |
 
 ### Data & Ops Snapshot 
+<details>
+    
 | SeriesCode | Category | LeadLag | Source |
 | :--- | :--- | :--- | :--- |
 | `US_CCSA` | Labor | Coincident | FRED |
@@ -171,6 +173,7 @@ flowchart LR
 | :--- | :--- |
 | Bitcoin | Yahoo Finance |
 | Ethereum | Yahoo Finance |
+</details>
 
 ## Roadmap
 
