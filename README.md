@@ -82,12 +82,73 @@ flowchart LR
 | TF Strategy | -- | F#, MS SQL, Excel | WIP |
 
 ### Data & Ops Snapshot 
-Macro Indicators - 17 
-Crypto - 2 
-ETF - 5 
-Futures - 10
-FX - 7
+| SeriesCode | Category | LeadLag | Source |
+| :--- | :--- | :--- | :--- |
+| `US_CCSA` | Labor | Coincident | FRED |
+| `US_CPI` | Inflation | Coincident | FRED |
+| `US_DGORDER` | Activity | Coincident | FRED |
+| `US_HY_OAS` | Credit | Leading | FRED |
+| `US_ICSA` | Labor | Coincident | FRED |
+| `US_IG_OAS` | Credit | Leading | FRED |
+| `US_INDPRO` | Activity | Coincident | FRED |
+| `US_M2` | Liquidity | Leading | FRED |
+| `US_NFP` | Labor | Coincident | FRED |
+| `US_PERMITS` | Survey | Leading | FRED |
+| `US_PPI` | Inflation | Coincident | FRED |
+| `US_REAL_10Y` | Rates | Leading | FRED |
+| `US_REAL_GDP` | GDP | Lagging | FRED |
+| `US_T10Y2Y` | Rates | Leading | FRED |
+| `US_T10Y3M` | Rates | Leading | FRED |
+| `US_UMCSENT` | Survey | Leading | FRED |
+| `US_UNRATE` | Labor | Coincident | FRED |
+| `US_USD_BROAD` | FX | Leading | FRED |
 
+| Instrument | Asset Class |
+| :--- | :--- |
+| ASX 200 (Australia) | Index |
+| Sensex (India) | Index |
+| Bovespa (Brazil) | Index |
+| Dow Jones Industrial Average | Index |
+| CAC 40 (France) | Index |
+| FTSE 100 (UK) | Index |
+| DAX (Germany) | Index |
+| S&P 500 | Index |
+| Hang Seng (Hong Kong) | Index |
+| KOSPI (South Korea) | Index |
+| IPC MEXICO | Index |
+| Euronext 100 Index | Index |
+| Nikkei 225 (Japan) | Index |
+| Nasdaq 100 | Index |
+| Russell 2000 | Index |
+| SMI (Switzerland) | Index |
+| STI Index | Index |
+| Euro Stoxx 50 | Index |
+| CBOE Volatility Index | Index |
+| CSI 300 (China) | Index |
+| AUD/USD | FX |
+| Bitcoin | Crypto |
+| Brent Crude Oil | Future |
+| WTI Crude Oil | Future |
+| Invesco DB Commodity Index | ETF |
+| US Dollar Index (DXY) | FX |
+| Ethereum | Crypto |
+| EUR/USD | FX |
+| GBP/USD | FX |
+| Gold | Future |
+| Copper | Future |
+| High Yield Corporate Bond ETF | ETF |
+| Investment Grade Corp Bond ETF | ETF |
+| Natural Gas | Future |
+| Global Metals & Mining ETF | ETF |
+| Platinum | Future |
+| Silver | Future |
+| 20+ Year Treasury Bond ETF | ETF |
+| USD/CHF | FX |
+| USD/CNY | FX |
+| USD/JPY | FX |
+| Corn | Future |
+| Soybeans | Future |
+| Wheat | Future |
 ## Roadmap
 
 ## Design Decisions
